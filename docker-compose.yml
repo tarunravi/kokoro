@@ -4,7 +4,7 @@ services:
   kokoro-service:
     build: .
     ports:
-      - "8080:8080"
+      - "8073:8080"
     # Uncomment and adjust if you need GPU access:
     # deploy:
     #   resources:
