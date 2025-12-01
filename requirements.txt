@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+soundfile
+pydantic
+aiofiles
+kokoro-tts
+huggingface-hub
+# optional GPU-monitoring
+pynvml; platform_system != "Windows"

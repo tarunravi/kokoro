@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  kokoro-service:
+    build: .
+    ports:
+      - "8080:8080"
+    # Uncomment and adjust if you need GPU access:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
